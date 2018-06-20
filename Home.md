@@ -245,7 +245,7 @@ After you've cloned this repository, let's verify the folder structure.
 
 ## Feedback
 
-Your feedback and suggestions on any part of this application is welcome. Please head over to [Contributions](CONTRIBUTING.md) to read the guidelines for making contributions. If you wish to drop suggestions via email, feel free to write to roy.biswajeet161@gmail.com.
+Your feedback and suggestions on any part of this application is welcome. Please head over to [Contributions](https://github.com/Biswajee/CV-Generator/blob/master/CONTRIBUTING.md) to read the guidelines for making contributions. If you wish to drop suggestions via email, feel free to write to roy.biswajeet161@gmail.com.
 
 ## Running the web application
 
